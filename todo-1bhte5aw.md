@@ -1,0 +1,54 @@
+# Transformasi Portfolio Engineering — Sesi Ini
+
+- [x] Mengidentifikasi aturan tata letak yang menempatkan elemen terlalu dekat dengan sisi kiri dan kanan layar.
+- [x] Menambah jarak horizontal yang nyaman pada desktop dan mobile.
+- [x] Memverifikasi halaman utama dan menjalankan pemeriksaan teknis; checkpoint akan disimpan untuk merekam revisi ini.
+- [x] Meneliti ekspektasi portfolio Full-Stack Engineer dan AI Engineer yang relevan dengan rekrutmen saat ini.
+- [x] Menyusun ulang struktur dan seluruh narasi situs untuk fokus pada karya engineering, kemampuan teknis, dan kesiapan kerja.
+- [x] Mengganti konten serta tampilan yang masih bertema pengaduan atau konsultasi.
+- [x] Memverifikasi tampilan responsif dan pemeriksaan teknis; checkpoint versi baru siap disimpan.
+- [x] Memindahkan panel Engineering Snapshot agar tidak menumpuk dengan portrait dan label hero.
+- [x] Menambahkan animasi micro-interaction yang halus dan mendukung reduced motion.
+- [x] Memverifikasi hero desktop dan mobile serta menjalankan pemeriksaan teknis; checkpoint koreksi siap disimpan.
+- [x] Mengganti aksen hijau dengan pink yang tetap kontras terhadap latar hitam.
+- [x] Mengembalikan headline utama hero ke Bahasa Inggris.
+- [x] Memverifikasi kontras dan tampilan responsif serta menjalankan pemeriksaan teknis; checkpoint palet baru siap disimpan.
+- [x] Menghapus filter gelap, overlay, label, dan panel snapshot dari portrait Malika.
+- [x] Memverifikasi portrait pada desktop dan mobile serta menjalankan pemeriksaan teknis; checkpoint koreksi siap disimpan.
+- [x] Menambahkan marquee otomatis dari kanan ke kiri yang memperkuat identitas portfolio engineering.
+- [x] Menambahkan motion terkoordinasi pada section, kartu, dan register tanpa mengganggu keterbacaan.
+- [x] Memverifikasi motion di desktop dan mobile serta reduced-motion sebelum menyimpan checkpoint.
+- [x] Mengubah seluruh copy portfolio menjadi Bahasa Inggris profesional, kecuali nama dan data identitas yang harus dipertahankan.
+- [x] Membuat dan memvalidasi reusable skill untuk proses redesign portfolio engineering.
+- [x] Menambahkan tombol Download CV dengan hover yang menarik pada hero utama.
+- [x] Mengganti roadmap dengan tiga showcase proyek bergaya layar Mac dan menyiapkan status GitHub/demo tanpa tautan palsu.
+- [x] Memverifikasi showcase pada desktop dan mobile, menjalankan build, dan memvalidasi skill sebelum menyimpan checkpoint.
+- [x] Mengembalikan seluruh copy antarmuka portfolio ke Bahasa Indonesia profesional.
+- [x] Menghapus showcase proyek bergaya Mac dan mengembalikan roadmap awal.
+- [x] Memverifikasi Bahasa Indonesia dan roadmap yang dipulihkan pada desktop serta mobile, lalu menjalankan build produksi.
+- [x] Mengecilkan portrait Malika sedikit pada hero desktop dan mobile.
+- [x] Memverifikasi komposisi hero yang diperbarui pada desktop dan mobile; checkpoint siap disimpan.
+- [x] Meninjau CV dan referensi untuk mengidentifikasi fakta serta pencapaian yang dapat digunakan secara aman.
+- [x] Menyusun ulang hero dan isi portfolio agar berorientasi karya, kontribusi, dan hasil yang terverifikasi.
+- [x] Memverifikasi struktur konten baru pada desktop dan mobile serta menjalankan build produksi sebelum menyimpan checkpoint.
+- [x] Mengubah seluruh copy public-facing portfolio ke Bahasa Inggris profesional.
+- [x] Memverifikasi copy Inggris, layout responsif, dan build produksi sebelum menyimpan checkpoint.
+- [x] Menguatkan entrance animation pada hero, section, kartu, dan register agar terlihat jelas saat halaman digunakan.
+- [x] Menambahkan motion berkelanjutan yang ringan pada elemen visual utama dan marquee kanan-ke-kiri.
+- [x] Memverifikasi animasi pada desktop, mobile, dan reduced-motion sebelum menyimpan checkpoint.
+- [x] Memastikan repository GitHub privat tersedia dan mendorong source code portfolio terbaru.
+- [x] Mengekstrak nama dan NPM terverifikasi dari dokumen tugas akhir.
+- [x] Menulis README portfolio yang memuat identitas, fitur, teknologi, cara menjalankan, dan tautan deployment.
+- [x] Memverifikasi README, mendorong pembaruannya ke GitHub, dan menyiapkan checkpoint.
+- [x] Mengecilkan portrait Malika lebih lanjut pada tampilan mobile tanpa mengubah hero desktop.
+- [x] Memverifikasi komposisi hero mobile dan menjalankan build produksi sebelum menyimpan checkpoint koreksi.
+- [x] Mengekstrak detail tugas akhir terverifikasi untuk case study dan mencatat bahwa tautan demo live akan ditambahkan kemudian.
+- [x] Menambahkan case study tugas akhir dengan status demo *Coming soon* serta tombol scroll-to-top yang muncul setelah scroll pada mobile.
+- [x] Memverifikasi fitur baru pada desktop dan mobile serta menjalankan build produksi; checkpoint dan pengiriman GitHub siap dilakukan.
+- [x] Memverifikasi branch utama dan mendorong commit terbaru ke GitHub privat.
+- [x] Memeriksa script build dan output folder project untuk mengidentifikasi penyebab kegagalan deployment Vercel.
+- [x] Menambahkan konfigurasi Vercel untuk frontend statis dan memvalidasi output build.
+- [x] Menyimpan checkpoint, mendorong konfigurasi deployment ke GitHub, dan menyiapkan langkah redeploy di Vercel.
+- [x] Menemukan file sumber portrait dan ikon untuk menggantikan referensi Manus-hosted.
+- [x] Mengemas aset agar tersedia pada deployment Vercel dan memperbarui referensi portfolio.
+- [x] Memverifikasi URL aset publik dan build produksi; checkpoint serta pengiriman perbaikan aset ke GitHub siap dilakukan.
