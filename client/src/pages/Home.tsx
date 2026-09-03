@@ -33,6 +33,9 @@ const ASSETS = {
   mark: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663567085695/NaUEuUKdWQcBValw.png",
   cvPdf: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/AshiNuQGcWSxkcqc.pdf",
   certificate: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/TXaTVqmooCuHTqrc.pdf",
+  specDrivenCertificate: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/XnGFEPRifPHqZDaB.pdf",
+  cloudCertificate: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/nKLzRNVRRDCelWJb.pdf",
+  pythonCertificate: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/lkgONXEuqHgoUunt.pdf",
   laporinScreenshot: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/nGfQiFAtOpWmqDaF.png",
   santappScreenshot: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/donLBmdVMYigLvCS.png",
   seungbufestScreenshot: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663909294403/asvtypaQsVxAYyxx.png",
@@ -46,12 +49,14 @@ const navigation = {
     { label: "Keahlian", href: "#focus" },
     { label: "Pengalaman", href: "#experience" },
     { label: "Proyek", href: "#projects" },
+    { label: "Sertifikat", href: "#credentials" },
     { label: "Kontak", href: "#contact" },
   ],
   en: [
     { label: "Expertise", href: "#focus" },
     { label: "Experience", href: "#experience" },
     { label: "Projects", href: "#projects" },
+    { label: "Credentials", href: "#credentials" },
     { label: "Contact", href: "#contact" },
   ],
 };
@@ -65,7 +70,7 @@ const content = {
     heroSummary: "Lulusan Sistem Informasi Universitas Siliwangi dengan IPK 3,75/4,00. Berpengalaman menganalisis kebutuhan, merancang UI/UX, dan mengembangkan sistem informasi berbasis web menggunakan Laravel dan MySQL.",
     explore: "Lihat keahlian",
     viewProjects: "Lihat proyek",
-    download: "View CV",
+    download: "Unduh CV",
     signals: ["Analisis kebutuhan", "Pengembangan web", "UI/UX & BPMN"],
     focusMarker: "Keahlian utama",
     focusOverline: "Analisis hingga implementasi",
@@ -123,7 +128,20 @@ const content = {
       { level: "SMA", institution: "SMAN 2 Tasikmalaya", year: "2022", detail: "Bendahara OSIS · mengikuti kaderisasi dan MPLS" },
       { level: "S1", institution: "Universitas Siliwangi", year: "2026", detail: "Sistem Informasi · IPK 3,75/4,00 · selesai 2026" },
     ],
-    workshops: ["Gemini Unity Festival · 2026", "Pelatihan Digital Marketing Affiliate Program dan Content Creator · Juni 2025", "Dari Data Menjadi Aksi — Pelatihan UMKM Inkubasi Bisnis · Juli 2025", "Data Berdampak dan Bermakna · Juli 2025"],
+    workshops: ["Gemini Unity Festival · 2026", "Dicoding courses: software development, cloud, Gen AI, and Python · 2026", "BPS training: digital marketing, MSME incubation, and data dissemination · 2025"],
+    credentialsMarker: "Sertifikat & pelatihan",
+    credentialsOverline: "Pembelajaran terstruktur · bukti perkembangan",
+    credentialsTitle: <>Bukti belajar yang <em>terus berkembang.</em></>,
+    credentialsNote: "Kredensial berikut merangkum course Dicoding yang relevan dengan pengembangan software, cloud, AI, dan Python, serta pelatihan yang diikuti selama kerja praktik di BPS.",
+    credentials: [
+      { title: "Gemini Unity Festival 2026", organization: "UKM KPM Universitas Siliwangi & Google Student Ambassador Hub", date: "28 Juli 2026", type: "CERTIFICATE · AI INNOVATION", skills: ["Artificial Intelligence (AI)", "Digital Intelligence"], href: ASSETS.certificate, linkLabel: "Lihat sertifikat" },
+      { title: "Spec-Driven Development dengan Kiro", organization: "Dicoding Indonesia", date: "24 Agustus 2026 · berlaku hingga 24 Agustus 2029", type: "COURSE CERTIFICATE · SOFTWARE DEVELOPMENT", skills: ["Software Development", "Requirements Analysis", "Prompt Engineering"], href: ASSETS.specDrivenCertificate, linkLabel: "Lihat sertifikat" },
+      { title: "Belajar Dasar Cloud dan Gen AI di AWS", organization: "Dicoding Indonesia", date: "28 Agustus 2026 · berlaku hingga 28 Agustus 2029", type: "COURSE CERTIFICATE · CLOUD & AI", skills: ["Amazon Web Services (AWS)", "Cloud Computing", "Generative AI"], href: ASSETS.cloudCertificate, linkLabel: "Lihat sertifikat" },
+      { title: "Memulai Pemrograman dengan Python", organization: "Dicoding Indonesia", date: "28 Agustus 2026 · berlaku hingga 28 Agustus 2029", type: "COURSE CERTIFICATE · PYTHON", skills: ["Python", "Object-Oriented Programming", "Unit Testing"], href: ASSETS.pythonCertificate, linkLabel: "Lihat sertifikat" },
+      { title: "Digital Marketing, Affiliate Program & Content Creator Training", organization: "BPS - Statistics Indonesia · BPS Kota Tasikmalaya", date: "Juni 2025", type: "BPS TRAINING · CONTENT", skills: ["Digital Marketing", "Content Creation", "Affiliate Marketing"], href: "", linkLabel: "Training record" },
+      { title: "MSME Business Incubation Training: Turning Data into Action", organization: "BPS - Statistics Indonesia · BPS Kota Tasikmalaya", date: "Juli 2025", type: "BPS TRAINING · MSME", skills: ["Business Incubation", "Data-Driven Decision Making", "MSME Development"], href: "", linkLabel: "Training record" },
+      { title: "Family-Based MSME Data Tabulation, Analysis & Dissemination Training", organization: "BPS - Statistics Indonesia · BPS Kota Tasikmalaya", date: "Juli 2025", type: "BPS TRAINING · DATA", skills: ["Data Analysis", "Data Tabulation", "Data Dissemination", "Data Processing"], href: "", linkLabel: "Training record" },
+    ],
     contactMarker: "Kontak",
     contactTitle: <>Mari membangun solusi digital yang <em>bermanfaat.</em></>,
     contactCopy: "Terbuka untuk peluang kerja junior, program pengembangan, maupun kolaborasi di bidang web development, system analysis, dan digital solutions.",
@@ -141,7 +159,7 @@ const content = {
     heroSummary: "Information Systems graduate from Universitas Siliwangi with a 3.75/4.00 GPA. Experienced in requirements analysis, UI/UX design, and web-based information system development using Laravel and MySQL.",
     explore: "Explore expertise",
     viewProjects: "View projects",
-    download: "View CV",
+    download: "Download CV",
     signals: ["Requirements analysis", "Web development", "UI/UX & BPMN"],
     focusMarker: "Core expertise",
     focusOverline: "From analysis to implementation",
@@ -199,7 +217,20 @@ const content = {
       { level: "SMA", institution: "SMAN 2 Tasikmalaya", year: "2022", detail: "OSIS Treasurer · joined student orientation and leadership programmes" },
       { level: "Bachelor's", institution: "Universitas Siliwangi", year: "2026", detail: "Information Systems · GPA 3.75/4.00 · completed 2026" },
     ],
-    workshops: ["Gemini Unity Festival · 2026", "Digital Marketing Affiliate Program and Content Creator Training · June 2025", "From Data to Action — MSME Business Incubation Training · July 2025", "Data with Impact and Meaning · July 2025"],
+    workshops: ["Gemini Unity Festival · 2026", "Dicoding courses: software development, cloud, Gen AI, and Python · 2026", "BPS training: digital marketing, MSME incubation, and data dissemination · 2025"],
+    credentialsMarker: "Certificates & training",
+    credentialsOverline: "Structured learning · evidence of growth",
+    credentialsTitle: <>Evidence of learning that <em>keeps evolving.</em></>,
+    credentialsNote: "These credentials bring together Dicoding courses relevant to software development, cloud, AI, and Python, along with training attended during the BPS internship.",
+    credentials: [
+      { title: "Gemini Unity Festival 2026", organization: "UKM KPM Universitas Siliwangi & Google Student Ambassador Hub", date: "July 28, 2026", type: "CERTIFICATE · AI INNOVATION", skills: ["Artificial Intelligence (AI)", "Digital Intelligence"], href: ASSETS.certificate, linkLabel: "View certificate" },
+      { title: "Spec-Driven Development dengan Kiro", organization: "Dicoding Indonesia", date: "August 24, 2026 · valid until August 24, 2029", type: "COURSE CERTIFICATE · SOFTWARE DEVELOPMENT", skills: ["Software Development", "Requirements Analysis", "Prompt Engineering"], href: ASSETS.specDrivenCertificate, linkLabel: "View certificate" },
+      { title: "Belajar Dasar Cloud dan Gen AI di AWS", organization: "Dicoding Indonesia", date: "August 28, 2026 · valid until August 28, 2029", type: "COURSE CERTIFICATE · CLOUD & AI", skills: ["Amazon Web Services (AWS)", "Cloud Computing", "Generative AI"], href: ASSETS.cloudCertificate, linkLabel: "View certificate" },
+      { title: "Memulai Pemrograman dengan Python", organization: "Dicoding Indonesia", date: "August 28, 2026 · valid until August 28, 2029", type: "COURSE CERTIFICATE · PYTHON", skills: ["Python", "Object-Oriented Programming", "Unit Testing"], href: ASSETS.pythonCertificate, linkLabel: "View certificate" },
+      { title: "Digital Marketing, Affiliate Program & Content Creator Training", organization: "BPS - Statistics Indonesia · BPS Kota Tasikmalaya", date: "June 2025", type: "BPS TRAINING · CONTENT", skills: ["Digital Marketing", "Content Creation", "Affiliate Marketing"], href: "", linkLabel: "Training record" },
+      { title: "MSME Business Incubation Training: Turning Data into Action", organization: "BPS - Statistics Indonesia · BPS Kota Tasikmalaya", date: "July 2025", type: "BPS TRAINING · MSME", skills: ["Business Incubation", "Data-Driven Decision Making", "MSME Development"], href: "", linkLabel: "Training record" },
+      { title: "Family-Based MSME Data Tabulation, Analysis & Dissemination Training", organization: "BPS - Statistics Indonesia · BPS Kota Tasikmalaya", date: "July 2025", type: "BPS TRAINING · DATA", skills: ["Data Analysis", "Data Tabulation", "Data Dissemination", "Data Processing"], href: "", linkLabel: "Training record" },
+    ],
     contactMarker: "Contact",
     contactTitle: <>Let's build digital solutions that <em>make an impact.</em></>,
     contactCopy: "Open to junior roles, development programmes, and collaborations in web development, system analysis, and digital solutions.",
@@ -332,9 +363,11 @@ export default function Home() {
 
         <section id="projects" className="roadmap-section projects-section" aria-labelledby="projects-title" data-reveal><div className="section-wrap"><div className="roadmap-heading"><div className="marker-stack"><SectionMarker number="05">{t.projectsMarker}</SectionMarker><span className="dossier-stamp">MA // PROJECT REGISTER</span></div><div><p className="overline">{t.projectsOverline}</p><h2 id="projects-title">{t.projectsTitle}</h2></div></div><p className="projects-disclaimer">{t.projectsNote}</p><div className="projects-grid">{t.projects.map((project) => <article className="project-card" key={project.title}><div className="project-window"><div className="window-bar"><div className="window-dots"><i /><i /><i /></div><span>malika / project</span><small>{project.number}</small></div><ProjectPreview icon={project.icon} screenshot={project.screenshot} title={project.title} /></div><div className="project-card-copy"><div className="project-meta"><span>{project.number}</span><small>{project.type}</small></div><h3>{project.title}</h3><p>{project.copy}</p><div className="tag-list">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><div className="project-actions"><span className="project-action is-pending"><FileText size={12} /> {language === "id" ? "Bukti proyek tersedia" : "Project evidence"}</span><a className="project-action" href={project.source} target="_blank" rel="noreferrer"><Code2 size={12} /> Source code</a></div></div></article>)}</div><div className="research-strip"><div><Layers3 size={21} /><span>{language === "id" ? "Prinsip proyek" : "Project principle"}</span></div><p>{language === "id" ? "Teknologi digunakan untuk membantu pengguna, merapikan proses, dan membuat solusi lebih mudah dipahami—bukan sekadar menambah fitur." : "Technology should help users, clarify processes, and make solutions easier to understand—not simply add more features."}</p></div></div></section>
 
-        <section className="education-section proof-section" aria-labelledby="education-title" data-reveal><div className="section-wrap proof-layout"><div className="proof-copy"><div className="marker-stack"><SectionMarker number="06">{t.educationMarker}</SectionMarker><span className="dossier-stamp">MA // PROFILE REGISTER</span></div><h2 id="education-title">{t.educationTitle}</h2><p>{t.educationCopy}</p></div><div className="education-list"><div className="education-history">{t.educationHistory.map((item, index) => <div className={`education-row ${index === t.educationHistory.length - 1 ? "current" : ""}`} key={item.level}><span className="education-level">{item.level}</span><div><strong>{item.institution}</strong><small>{item.detail}</small></div><span className="education-year">{item.year}</span>{index === t.educationHistory.length - 1 ? <GraduationCap size={20} /> : <span className="education-dot" />}</div>)}</div><div className="workshop-record"><span><Sparkles size={17} /> {language === "id" ? "Workshop & pengembangan" : "Workshops & development"}</span><ul>{t.workshops.map((workshop) => <li key={workshop}>{workshop}</li>)}</ul><a className="certificate-link" href={ASSETS.certificate} target="_blank" rel="noreferrer"><Award size={14} /> View certificate</a></div></div></div></section>
+        <section className="education-section proof-section" aria-labelledby="education-title" data-reveal><div className="section-wrap proof-layout"><div className="proof-copy"><div className="marker-stack"><SectionMarker number="06">{t.educationMarker}</SectionMarker><span className="dossier-stamp">MA // PROFILE REGISTER</span></div><h2 id="education-title">{t.educationTitle}</h2><p>{t.educationCopy}</p></div><div className="education-list"><div className="education-history">{t.educationHistory.map((item, index) => <div className={`education-row ${index === t.educationHistory.length - 1 ? "current" : ""}`} key={item.level}><span className="education-level">{item.level}</span><div><strong>{item.institution}</strong><small>{item.detail}</small></div><span className="education-year">{item.year}</span>{index === t.educationHistory.length - 1 ? <GraduationCap size={20} /> : <span className="education-dot" />}</div>)}</div><div className="workshop-record"><span><Sparkles size={17} /> {language === "id" ? "Workshop & pengembangan" : "Workshops & development"}</span><ul>{t.workshops.map((workshop) => <li key={workshop}>{workshop}</li>)}</ul><a className="certificate-link" href={ASSETS.certificate} target="_blank" rel="noreferrer"><Award size={14} /> {language === "id" ? "Lihat sertifikat" : "View certificate"}</a></div></div></div></section>
 
-        <section id="contact" className="contact-section" aria-labelledby="contact-title" data-reveal><div className="contact-grid-pattern" aria-hidden="true" /><div className="section-wrap contact-layout"><div className="contact-mark"><Mark /><span>MA //<br />07</span></div><div className="contact-copy"><div className="marker-stack"><SectionMarker number="07">{t.contactMarker}</SectionMarker><span className="dossier-stamp">MA // AVAILABILITY FILE</span></div><h2 id="contact-title">{t.contactTitle}</h2><p>{t.contactCopy}</p><div className="contact-actions"><a className="button button-light" href="mailto:malikafanyzara34@gmail.com">{t.emailLabel} <Mail size={17} /></a><a className="inline-link light-link" href="https://wa.me/6285877088810" target="_blank" rel="noreferrer">{t.whatsappLabel} <Phone size={17} /></a><a className="inline-link light-link" href="https://www.instagram.com/maleycca" target="_blank" rel="noreferrer">{t.instagramLabel} <Instagram size={17} /></a><a className="inline-link light-link" href="https://www.linkedin.com/in/malika-fanyzar-azzahra-49873b292" target="_blank" rel="noreferrer">{t.linkedinLabel} <ArrowUpRight size={17} /></a></div></div></div></section>
+        <section id="credentials" className="credentials-section" aria-labelledby="credentials-title" data-reveal><div className="section-wrap"><div className="section-heading"><div className="marker-stack"><SectionMarker number="07">{t.credentialsMarker}</SectionMarker><span className="dossier-stamp">MA // CREDENTIAL REGISTER</span></div><div><p className="overline">{t.credentialsOverline}</p><h2 id="credentials-title">{t.credentialsTitle}</h2></div><p className="heading-note">{t.credentialsNote}</p></div><div className="credentials-grid">{t.credentials.map((credential, index) => <article className={`credential-card ${credential.href ? "has-media" : "record-only"}`} key={credential.title}><div className="credential-card-top"><span>{String(index + 1).padStart(2, "0")}</span><small>{credential.type}</small><Award size={21} strokeWidth={1.55} /></div><h3>{credential.title}</h3><p className="credential-organization">{credential.organization}</p><p className="credential-date">{credential.date}</p><div className="tag-list">{credential.skills.map((skill) => <span key={skill}>{skill}</span>)}</div>{credential.href ? <a className="certificate-link" href={credential.href} target="_blank" rel="noreferrer"><Award size={14} /> {credential.linkLabel}</a> : <span className="credential-record"><FileText size={13} /> {credential.linkLabel}</span>}</article>)}</div></div></section>
+
+        <section id="contact" className="contact-section" aria-labelledby="contact-title" data-reveal><div className="contact-grid-pattern" aria-hidden="true" /><div className="section-wrap contact-layout"><div className="contact-mark"><Mark /><span>MA //<br />08</span></div><div className="contact-copy"><div className="marker-stack"><SectionMarker number="08">{t.contactMarker}</SectionMarker><span className="dossier-stamp">MA // AVAILABILITY FILE</span></div><h2 id="contact-title">{t.contactTitle}</h2><p>{t.contactCopy}</p><div className="contact-actions"><a className="button button-light" href="mailto:malikafanyzara34@gmail.com">{t.emailLabel} <Mail size={17} /></a><a className="inline-link light-link" href="https://wa.me/6285877088810" target="_blank" rel="noreferrer">{t.whatsappLabel} <Phone size={17} /></a><a className="inline-link light-link" href="https://www.instagram.com/maleycca" target="_blank" rel="noreferrer">{t.instagramLabel} <Instagram size={17} /></a><a className="inline-link light-link" href="https://www.linkedin.com/in/malika-fanyzar-azzahra-49873b292" target="_blank" rel="noreferrer">{t.linkedinLabel} <ArrowUpRight size={17} /></a></div></div></div></section>
       </main>
 
       <button className={`mobile-scroll-top ${showScrollTop ? "is-visible" : ""}`} type="button" onClick={scrollToTop} aria-label="Scroll back to top"><ArrowUp size={18} /><span>TOP</span></button>

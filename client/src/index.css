@@ -427,6 +427,30 @@ h2 { margin: 0; color: var(--ink); font-size: clamp(43px, 5vw, 74px); font-weigh
 .queue-status { display: flex; align-items: center; gap: 6px; margin-top: 16px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.1); color: #91b0a9; font-family: var(--mono); font-size: 6px; }
 .queue-status i { width: 6px; height: 6px; border-radius: 50%; background: var(--acid); }
 
+.credentials-section { position: relative; overflow: hidden; padding: clamp(75px, 9vw, 125px) var(--page-gutter); background: #091219; color: var(--paper); }
+.credentials-section::before { content: "CREDENTIALS / LEARNING LOG"; position: absolute; top: 22px; right: var(--page-gutter); color: rgba(108,224,208,.4); font-family: var(--mono); font-size: 7px; letter-spacing: .11em; }
+.credentials-section .section-marker { color: var(--cyan); }
+.credentials-section .dossier-stamp { color: #6bb9af; }
+.credentials-section .overline { color: var(--cyan); }
+.credentials-section h2 { max-width: 640px; color: var(--paper); }
+.credentials-section h2 em { color: var(--acid); }
+.credentials-section .heading-note { color: #a3b4b0; }
+.credentials-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin-top: 46px; border: 1px solid var(--line); background: var(--line); }
+.credential-card { display: flex; min-height: 305px; flex-direction: column; padding: 20px 18px 18px; background: #0d1a21; transition: transform 260ms var(--ease-out), background 220ms var(--ease-out), border-color 220ms var(--ease-out), box-shadow 260ms var(--ease-out); }
+.credential-card:hover { background: #12232b; }
+.credential-card-top { display: flex; align-items: center; gap: 9px; color: var(--acid); }
+.credential-card-top > span { font-family: var(--mono); font-size: 9px; letter-spacing: .08em; }
+.credential-card-top small { flex: 1; color: #89b7af; font-family: var(--mono); font-size: 6px; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
+.credential-card-top svg { color: var(--acid); }
+.credential-card h3 { max-width: 320px; margin: 28px 0 10px; color: var(--paper); font-size: clamp(20px, 2vw, 27px); font-weight: 560; letter-spacing: -.055em; line-height: 1.08; }
+.credential-organization { min-height: 34px; margin: 0; color: #9ccfc6; font-size: 11px; line-height: 1.5; }
+.credential-date { margin: 9px 0 0; color: #7c9690; font-family: var(--mono); font-size: 8px; letter-spacing: .035em; line-height: 1.5; }
+.credential-card .tag-list { margin-top: 16px; }
+.credential-card .tag-list span { border-color: rgba(108,224,208,.26); color: #b7d0ca; }
+.credential-card .certificate-link { align-self: flex-start; margin-top: auto; border-color: rgba(241,160,197,.55); }
+.credential-record { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; margin-top: auto; padding-top: 15px; color: #7faaa1; font-family: var(--mono); font-size: 8px; letter-spacing: .05em; text-transform: uppercase; }
+.credential-record svg { color: var(--cyan); }
+
 .site-footer { min-height: 88px; padding: 18px var(--page-gutter); display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 28px; background: #060b0f; color: #a8b7b4; font-family: var(--mono); font-size: 9px; letter-spacing: .05em; }
 .site-footer div { display: flex; align-items: center; gap: 12px; }
 .site-footer div > span:nth-child(2) { color: var(--acid); font-size: 8px; }
@@ -456,10 +480,10 @@ h2 { margin: 0; color: var(--ink); font-size: clamp(43px, 5vw, 74px); font-weigh
   .contact-mark::after { animation: orbit-outline 8s reverse linear infinite; }
   [data-reveal] .section-wrap { opacity: 0; transform: translate3d(0, 38px, 0); }
   [data-reveal].is-visible .section-wrap { animation: section-enter .9s var(--ease-out) both; }
-  [data-reveal].is-visible .focus-card, [data-reveal].is-visible .roadmap-card, [data-reveal].is-visible .proof-list div, [data-reveal].is-visible .workflow-list li, [data-reveal].is-visible .focus-evidence > div { animation: item-enter .78s var(--ease-out) both; }
-  [data-reveal].is-visible .focus-card:nth-child(2), [data-reveal].is-visible .roadmap-card:nth-child(2), [data-reveal].is-visible .proof-list div:nth-child(2), [data-reveal].is-visible .workflow-list li:nth-child(2), [data-reveal].is-visible .focus-evidence > div:nth-child(2) { animation-delay: .12s; }
-  [data-reveal].is-visible .focus-card:nth-child(3), [data-reveal].is-visible .roadmap-card:nth-child(3), [data-reveal].is-visible .proof-list div:nth-child(3), [data-reveal].is-visible .workflow-list li:nth-child(3), [data-reveal].is-visible .focus-evidence > div:nth-child(3) { animation-delay: .24s; }
-  [data-reveal].is-visible .proof-list div:nth-child(4), [data-reveal].is-visible .workflow-list li:nth-child(4) { animation-delay: .36s; }
+  [data-reveal].is-visible .focus-card, [data-reveal].is-visible .roadmap-card, [data-reveal].is-visible .credential-card, [data-reveal].is-visible .proof-list div, [data-reveal].is-visible .workflow-list li, [data-reveal].is-visible .focus-evidence > div { animation: item-enter .78s var(--ease-out) both; }
+  [data-reveal].is-visible .focus-card:nth-child(2), [data-reveal].is-visible .roadmap-card:nth-child(2), [data-reveal].is-visible .credential-card:nth-child(2), [data-reveal].is-visible .proof-list div:nth-child(2), [data-reveal].is-visible .workflow-list li:nth-child(2), [data-reveal].is-visible .focus-evidence > div:nth-child(2) { animation-delay: .12s; }
+  [data-reveal].is-visible .focus-card:nth-child(3), [data-reveal].is-visible .roadmap-card:nth-child(3), [data-reveal].is-visible .credential-card:nth-child(3), [data-reveal].is-visible .proof-list div:nth-child(3), [data-reveal].is-visible .workflow-list li:nth-child(3), [data-reveal].is-visible .focus-evidence > div:nth-child(3) { animation-delay: .24s; }
+  [data-reveal].is-visible .credential-card:nth-child(4), [data-reveal].is-visible .proof-list div:nth-child(4), [data-reveal].is-visible .workflow-list li:nth-child(4) { animation-delay: .36s; }
   .focus-card, .roadmap-card, .proof-list div, .workflow-list li, .tag-list span { transition: transform 260ms var(--ease-out), background 220ms var(--ease-out), border-color 220ms var(--ease-out), box-shadow 260ms var(--ease-out); }
   .focus-card:hover, .roadmap-card:hover { transform: translate3d(0, -8px, 0); border-color: var(--pink-deep); box-shadow: 0 12px 24px rgba(86, 46, 68, .12); }
   .proof-list div:hover { transform: translate3d(10px, 0, 0); }
@@ -510,6 +534,7 @@ h2 { margin: 0; color: var(--ink); font-size: clamp(43px, 5vw, 74px); font-weigh
   .case-study-lead { grid-template-columns: minmax(0, 1fr) minmax(230px, .58fr); gap: 35px; }
   .roadmap-heading { grid-template-columns: 150px 1fr; }
   .proof-layout { gap: 55px; }
+  .credentials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 680px) {
@@ -534,7 +559,7 @@ h2 { margin: 0; color: var(--ink); font-size: clamp(43px, 5vw, 74px); font-weigh
   .case-study-heading { grid-template-columns: 1fr; gap: 27px; }
   .case-study-heading .heading-note { grid-column: auto; }
   .heading-note { grid-column: auto; }
-  .focus-grid, .roadmap-grid { grid-template-columns: 1fr; }
+  .focus-grid, .roadmap-grid, .credentials-grid { grid-template-columns: 1fr; }
   .focus-grid { margin-top: 47px; }
   .focus-card { min-height: 255px; padding: 22px 0; margin: 0; border-right: 0; border-bottom: 1px solid rgba(8,16,21,.2); }
   .focus-card h3 { margin-top: 50px; }
